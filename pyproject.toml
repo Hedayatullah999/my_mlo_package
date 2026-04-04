@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "my_mlo_package"   # ✅ changed
+version = "0.1.0"
+description = "A simple data visualization toolkit for beginners"
+readme = "README.md"
+requires-python = ">=3.7"
+
+authors = [
+  {name = "Hidayat Ullah"}
+]
+
+dependencies = [
+    "pandas",
+    "matplotlib",
+    "seaborn"
+]
